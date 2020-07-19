@@ -1,7 +1,7 @@
-Check out docs at https://docs.vechain.org/.
+Check out docs at https://docs.vechain.org/
 
 Quicklink: 
-- Basic Knowledge : [Intro](https://docs.vechain.org/thor/learn/intro.html)
+- Basic Knowledge : [Intro](https://docs.vechain.org/thor/learn/)
 
 - Get Started : [Install](https://docs.vechain.org/thor/get-started/installation.html)
 
