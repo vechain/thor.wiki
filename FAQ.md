@@ -2,7 +2,7 @@
 
 | Name|  Official/Community | Link | 
 | --- |  --- | --- |
-| VeChain Official explorer | Official | [Mainnet](https://explore.vechain.org/) / [Testnet](https://explore-testnet.vechain.org/) |
+| VeChain explorer | Official | [Mainnet](https://explore.vechain.org/) / [Testnet](https://explore-testnet.vechain.org/) |
 | Insight | Official  | [Mainnet](https://insight.vecha.in/#/main/) / [Testnet](https://insight.vecha.in/#/test/) |
 | VeChainStats | Community  | https://vechainstats.com/ |
 | Vexplorer (beta) | Community  | https://vexplorer.io/ |
