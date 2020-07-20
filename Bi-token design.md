@@ -1,3 +1,5 @@
+[View on VeChain Docs](https://docs.vechain.org/thor/learn/two-token-design.html)
+
 Financial characteristics are inherent in every blockchain. A proper economic model is one of the fundamental elements in a blockchain ecosystem, and a key factor for its success. We have learned from our business partners, especially corporations and enterprise business owners, that one of major obstacles to adopting blockchain technologies is the unpredictability of the cost of using blockchain, thanks to the volatility of cryptocurrencies. 
 
 To tackle the problem, we design a bi-token system that includes the VeChain Token (VET) and VeThor Token (VTHO). The function of VET is to serve as value-transfer medium, or in other words, smart money, to enable rapid value circulation within the VeChainThor ecosystem. On the other hand, VTHO represents the underlying cost of using VeChainThor and will be consumed (or, in other words, destroyed) after on-chain operations are performed. According to our design, VTHO is generated from holding VET with a constant speed. In this way, we are able to detach the direct cost of using VeChainThor from the VET price.

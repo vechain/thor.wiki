@@ -1,3 +1,5 @@
+[View on VeChain Docs](https://docs.vechain.org/thor/learn/transaction-model.html)
+
 ### Transaction Model
 
 VeChainThor adopts a new transaction model to tackle some of the fundamental problems that hinder a broader use of blockchain at the moment. The model is defined in Golang as:

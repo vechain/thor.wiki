@@ -1,3 +1,5 @@
+[View on VeChain Docs](https://docs.vechain.org/thor/learn/builtin-contracts.html)
+
 There are six smart contracts deployed in VeChainThor's genesis block. Their source code can be found [here](https://github.com/vechain/thor/tree/master/builtin/gen). We describe briefly what they do as follows:
 
 * `authority.sol` 

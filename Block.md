@@ -1,3 +1,5 @@
+[View on VeChain Docs](https://docs.vechain.org/thor/learn/block.html)
+
 ## Block
 
 VeChainThor defines a [block](https://github.com/vechain/thor/blob/master/block/block.go) in Golang as:

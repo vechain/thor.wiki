@@ -1,3 +1,5 @@
+[View on VeChain Docs](https://docs.vechain.org/thor/get-started/custom-network.html)
+
 # Build Your Custom Network
 
 To start your own custom network, you need to manually configure the genesis file. Once you finished the setup, it allows you to connect to your own network rather than connect to official network(mainnet/testnet)
